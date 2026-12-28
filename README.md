@@ -1,6 +1,6 @@
 Name: Jerry Oberko
 ID 22485768
-Github link: https://github.com/jerry-2006-svg/DCIT201_assignment_2_php
+Github link: https://github.com/jerry-2006-svg/DCIT201-assignment2-php-22485768
 
 Run it with:
 php index.php
