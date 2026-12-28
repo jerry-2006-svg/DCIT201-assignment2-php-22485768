@@ -50,7 +50,7 @@ Parent: ElectronicItem
 Parent: Product
 
 
-QUESTION 4
+Question 3
 
 
 Amount: GHS 200.00 | Method: MTN Mobile Money (0241234567) | Fee: GHS 2.00 | Total: GHS 202.00
