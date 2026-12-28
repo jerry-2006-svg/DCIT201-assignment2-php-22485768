@@ -1,5 +1,9 @@
 <?php
-
+/*
+Jerry Oberko
+22485768
+Question 2 Inheritance
+*/
 declare(strict_types=1);
 
 require_once __DIR__ . '/FoodItem.php';

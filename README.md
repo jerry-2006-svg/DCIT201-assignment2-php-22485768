@@ -1,6 +1,6 @@
 Name: Jerry Oberko
 ID 22485768
-Github link: 
+Github link: https://github.com/jerry-2006-svg/DCIT201_assignment_2_php
 
 Question 1
 
@@ -45,3 +45,16 @@ Tecno Spark (EL-002) - GHS 1,620.00 | Warranty: 24 months | Storage: 128GB
 SmartPhone is a Product: yes
 Parent: ElectronicItem
 Parent: Product
+
+
+QUESTION 4
+
+
+Amount: GHS 200.00 | Method: MTN Mobile Money (0241234567) | Fee: GHS 2.00 | Total: GHS 202.00
+Amount: GHS 200.00 | Method: Card ending 1111 | Fee: GHS 5.00 | Total: GHS 205.00
+Amount: GHS 200.00 | Method: Cash | Fee: GHS 0.00 | Total: GHS 200.00
+Amount: GHS 200.00 | Method: Bank Transfer (GCB Bank) | Fee: GHS 3.50 | Total: GHS 203.50
+
+Total fees: GHS 10.50
+
+Rejected: Phone number must be 10 digits starting with 0.
