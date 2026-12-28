@@ -1,8 +1,5 @@
 Campus Shop Products
 
-Run it with:
-php index.php
-
 
 Why SmartPhone can use $this->name but not $this->sku
 

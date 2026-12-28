@@ -2,6 +2,9 @@ Name: Jerry Oberko
 ID 22485768
 Github link: https://github.com/jerry-2006-svg/DCIT201_assignment_2_php
 
+Run it with:
+php index.php
+
 Question 1
 
 ID: 11012345

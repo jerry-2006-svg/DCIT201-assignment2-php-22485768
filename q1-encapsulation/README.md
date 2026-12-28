@@ -1,9 +1,7 @@
 Student Academic Record
 
 A small PHP class that keeps a student's course scores safe.
-Run it with:
 
-php index.php
 private vs readonly
 
 They control two different things.

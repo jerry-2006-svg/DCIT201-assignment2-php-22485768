@@ -1,8 +1,5 @@
 Checkout Payment Methods
 
-Run it with:
-php index.php
-
 
 How checkout() gives different results
 
