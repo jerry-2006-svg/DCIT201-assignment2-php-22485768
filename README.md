@@ -3,7 +3,7 @@ ID 22485768
 Github link: https://github.com/jerry-2006-svg/DCIT201-assignment2-php-22485768
 
 Run it with:
-php index.php
+index.php
 
 Question 1
 
@@ -61,3 +61,33 @@ Amount: GHS 200.00 | Method: Bank Transfer (GCB Bank) | Fee: GHS 3.50 | Total: G
 Total fees: GHS 10.50
 
 Rejected: Phone number must be 10 digits starting with 0.
+
+
+Question 4
+
+
+"Student ID",Name,Score
+11012345,"Ama Mensah",85
+11023456,"Kofi Boateng",72
+11034567,"Esi Owusu",64
+Records: 3. Generated on 2026-12-29
+
+Saved to /home/jerry/Desktop/DCIT201_assignment_2_php/q4-abstraction/output/lab-scores.csv
+
+# Lab Scores
+
+| Student ID | Name | Score |
+| --- | --- | --- |
+| 11012345 | Ama Mensah | 85 |
+| 11023456 | Kofi Boateng | 72 |
+| 11034567 | Esi Owusu | 64 |
+
+Records: 3. Generated on 2026-12-29
+
+Saved to /home/jerry/Desktop/DCIT201_assignment_2_php/q4-abstraction/output/lab-scores.md
+
+Cannot instantiate abstract class ReportExporter
+
+
+AI DECLARATION 
+I used AI to help explain each question and write a sample code on how it works
